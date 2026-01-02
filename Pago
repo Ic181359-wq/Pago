@@ -1,0 +1,7 @@
+eco "# Pago" >> README.md
+git init
+git añade README.md
+git commit -m "primer commit"
+git branch -M principal
+git remote add origin https://github.com/Ic181359-wq/Pago.git
+git push -u origen principal
